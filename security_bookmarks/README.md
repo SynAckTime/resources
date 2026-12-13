@@ -686,7 +686,7 @@
 
 [Namecheckup](https://namecheckup.com/)
 
-[User Search](http://www.usersearch.org/)
+[User Search](https://usersearch.com/)
 
 [WhatsMyName](https://whatsmyname.app/)
 
